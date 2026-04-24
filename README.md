@@ -1,16 +1,43 @@
-## Hi there 👋
+# João Sampaio — QA Analyst
 
-<!--
-**joaoluizcsampaio-commits/joaoluizcsampaio-commits** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+QA Analyst based in Braga, Portugal, with hands-on experience in 
+manual testing, API testing, and test automation.
 
-Here are some ideas to get you started:
+Certified by TripleTen's QA Analyst program (300+ hours), with 
+practical work across web, mobile, and API testing using real 
+applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Core Skills
+
+- Manual Testing (Web & Mobile)
+- API Testing — Postman, REST
+- Test Case Design & Bug Reporting
+- Test Automation — Python, Selenium, Pytest, Page Object Model
+- Tools: Jira · GitHub · Google Sheets · Android Studio
+- Database: SQL · PostgreSQL
+
+---
+
+## Portfolio
+
+| Project | Type | Stack |
+|---|---|---|
+| [urban-routes-ui-automation](https://github.com/joaoluizcsampaio-commits/urban-routes-ui-automation) | UI Test Automation | Python, Selenium, Pytest, POM |
+| [api-testing-postman](https://github.com/joaoluizcsampaio-commits/api-testing-postman) | API Testing | Postman, REST |
+| [mobile-manual-testing](https://github.com/joaoluizcsampaio-commits/mobile-manual-testing) | Mobile Manual Testing | Android Studio |
+| [manual-test-cases-and-bug-reports](https://github.com/joaoluizcsampaio-commits/manual-test-cases-and-bug-reports) | Manual Testing & Bug Reports | Jira, Google Sheets |
+
+---
+
+## Certifications
+
+QA Analyst — TripleTen | April 2026
+
+---
+
+## Contact
+
+- LinkedIn: [linkedin.com/in/joao-sampaio-qa](https://linkedin.com/in/joao-sampaio-qa)
+- Email: joaoluizcsampaio@gmail.com
