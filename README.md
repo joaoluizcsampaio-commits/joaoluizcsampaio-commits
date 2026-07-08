@@ -28,6 +28,7 @@ applications.
 | [api-testing-postman](https://github.com/joaoluizcsampaio-commits/api-testing-postman) | API Testing | Postman, REST |
 | [mobile-manual-testing](https://github.com/joaoluizcsampaio-commits/mobile-manual-testing) | Mobile Manual Testing | Android Studio |
 | [manual-test-cases-and-bug-reports](https://github.com/joaoluizcsampaio-commits/manual-test-cases-and-bug-reports) | Manual Testing & Bug Reports | Jira, Google Sheets |
+| [wallet-budgetbakers-qa](https://github.com/joaoluizcsampaio-commits/wallet-budgetbakers-qa) | Manual Testing & Bug Reports | Boundary/Negative Testing, Bug Reporting |
 
 ---
 
